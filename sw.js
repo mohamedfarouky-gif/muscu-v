@@ -1,6 +1,6 @@
 // À chaque modification du site, change ce numéro (v3 -> v4...) : c'est ce qui déclenche la mise à jour sur les téléphones.
-const CACHE = "muscu-v3";
-const FILES = ["./", "index.html", "manifest.webmanifest", "icon.svg"];
+const CACHE = "muscu-v4";
+const FILES = ["./", "index.html", "extras.js", "manifest.webmanifest", "icon.svg"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
 });

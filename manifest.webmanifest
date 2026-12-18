@@ -1,0 +1,11 @@
+{
+  "name": "Prise de masse en V",
+  "short_name": "Muscu V",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f6f4",
+  "theme_color": "#557c68",
+  "lang": "fr",
+  "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+}
